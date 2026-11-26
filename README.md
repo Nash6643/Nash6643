@@ -1,4 +1,4 @@
-# Hi there 👋 I'm a Software Engineering Student
+# Hi there 👋 I'm a Software Engineering Student in Istanbul
 
 💻 Software Engineering student based in **Istanbul, Türkiye**, interested in systems programming, AI engineering, and building software from the ground up.
 
